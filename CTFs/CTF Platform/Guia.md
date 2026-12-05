@@ -1,7 +1,7 @@
 # Guía CTF — Hacker Ético 2
 
 ![Materia](https://img.shields.io/badge/Materia-Hacker%20%C3%89tico%202-blueviolet?style=for-the-badge)
-![Estudiante](https://img.shields.io/badge/Estudiante-Miguel%20Ram%C3%ADrez%20Mej%C3%ADa-informational?style=for-the-badge)
+![Estudiante](https://img.shields.io/badge/Estudiante-Miguel%20Ram%C3%ADrez%20Meli%C3%ADa-informational?style=for-the-badge)
 ![Profesor](https://img.shields.io/badge/Profesor-Carlos%20Edwin%20Rodriguez-success?style=for-the-badge)
 ![Puntaje](https://img.shields.io/badge/Puntaje-700%2F700-brightgreen?style=for-the-badge)
 ![Retos](https://img.shields.io/badge/Retos%20resueltos-4%2F4-brightgreen?style=for-the-badge)
